@@ -84,6 +84,8 @@ venv/
 **/dist/
 **/out/
 **/target/
+windows/installer_output/
+.venv-win/
 docker-data/
 docker-volume/
 *.log
@@ -101,3 +103,7 @@ results/
 Thumbs.db
 packaging/macos/venv/
 packaging/macos/bundled.env
+/.env
+
+#Text
+window_explain.md
