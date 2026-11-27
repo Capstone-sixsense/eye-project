@@ -1,2 +1,5 @@
 #include "../../Flutter/Flutter-Release.xcconfig"
 #include "Warnings.xcconfig"
+
+// 번들 Python venv가 arm64 전용이며, Flutter 3.41 + Xcode 27 lipo 다중 arch 검증 실패 회피
+ARCHS = arm64
